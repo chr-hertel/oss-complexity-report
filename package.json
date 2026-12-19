@@ -9,8 +9,8 @@
         "chartjs-plugin-zoom": "^3.0",
         "moment": "^2.31.0",
         "prettier": "^3.10",
-        "sass": "^1.106.1",
-        "vite": "^8.4.1"
+        "sass": "^1.109.0",
+        "vite": "^8.4.2"
     },
     "license": "MIT",
     "private": true,
